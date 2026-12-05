@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dil Hanem</title>
+  <meta name="description" content="İki kişilik günlük nefes ve sesli okuma uygulaması">
+  <meta name="theme-color" content="#f3f4f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1222" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Dil Hanem">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="ekran"><div class="yukleniyor"><div><div class="donen"></div>Yükleniyor…</div></div></main>
+
+  <nav class="nav" aria-label="Ana menü">
+    <div class="nav-ic">
+      <a href="#/panel" data-yol="/panel"><span data-ikon="panel"></span>Panel</a>
+      <a href="#/nefes" data-yol="/nefes"><span data-ikon="nefes"></span>Nefes</a>
+      <a href="#/okuma" data-yol="/okuma"><span data-ikon="okuma"></span>Okuma</a>
+      <a href="#/istatistik" data-yol="/istatistik"><span data-ikon="istatistik"></span>İstatistik</a>
+      <a href="#/basarilar" data-yol="/basarilar"><span data-ikon="basari"></span>Başarılar</a>
+    </div>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="guncelleme" class="guncelleme">Yeni sürüm hazır <button type="button" id="guncelle-btn">Yenile</button></div>
+
+  <noscript>Dil Hanem'i kullanmak için JavaScript'i açın.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
